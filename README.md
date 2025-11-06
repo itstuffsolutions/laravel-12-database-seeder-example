@@ -1,57 +1,20 @@
-# Laravel 12 Select2 Ajax Autocomplete Search Example
+# Laravel 12 Database Seeder Example
 
-This repository accompanies the blog post on ItStuffSolutions: [Laravel 12 Select2 Ajax Autocomplete Search Example](https://itstuffsolutiotions.io/laravel-12-select2-ajax-autocomplete-search-example/)  
-It shows how to implement a dynamic, searchable dropdown using **Select2 JS** and **Ajax** in a **Laravel 12** application.
+Learn how to create and use **Database Seeders in Laravel 12** to populate your application database with sample or dummy data. This guide covers generating seed classes, defining records, and running seeders using Artisan commands.
 
----
-
-## 🚀 Features
-
-- Live Ajax‐powered dropdown search with Select2.  
-- Real‐time server filtering for large datasets.  
-- Built with Laravel 12, jQuery, Select2 v4+ and Bootstrap styling.  
-- Easy to integrate or adapt in your own Laravel project.
+🧑‍💻 Tutorial Blog: [Laravel 12 Database Seeder Example](https://itstuffsolutiotions.io/laravel-12-database-seeder-example/)
 
 ---
 
-## 🧰 Prerequisites
+## 🚀 Introduction
 
-- PHP >= 8.1 (compatible with Laravel 12)  
-- Composer  
-- A fresh (or existing) Laravel 12 application  
-- MySQL / SQLite / other supported DB configured  
-- Node & npm (optional, if you compile frontend assets)  
-- jQuery and Select2 included in your view  
+Database seeding is a convenient way to insert default or test data into your Laravel application's database.  
+This tutorial explains how to:
+
+- Create a seeder class using Artisan
+- Insert sample or dummy data
+- Run seeders via the command line
+- Use `DatabaseSeeder` to manage multiple seeders
 
 ---
 
-## ⚙️ Installation & Setup
-
-```bash
-# Clone the repo (or create your project directory)
-git clone <your-repo-url>
-cd <your-repo-folder>
-
-# Install PHP dependencies
-composer install
-
-# Copy environment file and set up your DB credentials
-cp .env.example .env
-# Update .env:
-# DB_HOST=...
-# DB_DATABASE=...
-# DB_USERNAME=...
-# DB_PASSWORD=...
-
-# Generate Laravel application key
-php artisan key:generate
-
-# Run migrations (and optionally seed dummy data)
-php artisan migrate
-
-# (Optional) Install Node dependencies & compile assets
-npm install
-npm run dev
-
-# Serve the app locally
-php artisan serve
